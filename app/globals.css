@@ -2798,7 +2798,7 @@ a.code-line-link:hover .code-line-arrow {
   .mockup-perspective-wrapper {
     margin-top: 0;
     aspect-ratio: 16/10;
-    width: min(100%, calc(clamp(76px, 100svh - 560px, 240px) * 16 / 10));
+    width: min(100%, calc(clamp(76px, 100svh - 525px, 240px) * 16 / 10));
   }
   .mockup-card-primary {
     width: 90%;
