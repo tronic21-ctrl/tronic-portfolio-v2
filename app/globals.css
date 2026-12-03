@@ -1810,290 +1810,73 @@ h1,h2,h3,h4 { font-family:'Space Grotesk',sans-serif; }
   margin: 0;
 }
 
-.about-stats-glass {
-  margin-top: 2.5rem;
-  border: 1px solid var(--border-hi);
-  border-radius: 1.25rem;
-  background: rgba(6, 13, 26, 0.42);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  overflow: hidden;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
-  position: relative;
-  opacity: 0;
+/* About 03: proof ledger. A plain list: number, what it proves, where to
+   check it. Hairlines only; no panel, glow, gradient or status dots. */
+.proof-ledger {
+  list-style: none;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
 }
-.about-stats-glass::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, rgba(56, 189, 248, 0.05) 0%, rgba(129, 140, 248, 0.05) 100%);
-  pointer-events: none;
-}
-.about-stats-glass-header {
-  display: flex;
-  justify-content: space-between;
+.proof-row {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr) auto;
   align-items: center;
-  padding: 1rem 1.5rem;
-  border-bottom: 1px solid var(--border);
+  column-gap: 1.75rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+}
+.proof-num {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.62rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  position: relative;
-}
-.about-stats-status {
-  color: var(--accent);
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-}
-.about-stats-status::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 8px var(--accent);
-}
-/* Code Editor Style for Track Record */
-.code-editor-container {
-  display: flex;
-  flex-direction: column;
-  background: rgba(4, 9, 20, 0.45);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  border: 1px solid rgba(56, 189, 248, 0.15);
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
-}
-
-.code-editor-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0.75rem 1.25rem;
-  background: rgba(6, 13, 28, 0.7);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-  position: relative;
-}
-
-.code-editor-dots {
-  display: flex;
-  gap: 6px;
-  align-items: center;
-}
-
-.code-editor-dots .dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  opacity: 0.75;
-}
-
-.dot-red { background: #ff5f56; }
-.dot-yellow { background: #ffbd2e; }
-.dot-green { background: #27c93f; }
-
-.code-editor-tabs {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-}
-
-.code-editor-tab {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  background: rgba(255, 255, 255, 0.03);
-  padding: 0.4rem 0.85rem;
-  border-radius: 6px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
   color: var(--text-main);
 }
-
-.code-editor-tab .tab-icon {
-  color: var(--accent);
-  font-weight: 700;
+.proof-label {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-main);
 }
-
-.code-editor-body {
-  padding: 1.5rem;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: clamp(0.75rem, 2.2vw, 0.9rem);
-  line-height: 1.7;
-  color: #abb2bf;
-  overflow-x: auto;
+.proof-sub {
+  margin: 0.2rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--text-muted);
 }
-
-.code-line {
+.proof-links {
   display: flex;
-  align-items: center;
-  white-space: pre;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  column-gap: 1rem;
 }
-
-.code-line-main {
-  display: flex;
-  align-items: center;
-}
-
-.flex-wrap-bar {
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-/* Clickable proof rows in the "proven_by_code" panel */
-a.code-line-link {
-  text-decoration: none;
-  color: inherit;
-  cursor: pointer;
-  width: 100%;
-  border-radius: 6px;
-  padding: 0.15rem 0.4rem;
-  margin: 0 -0.4rem;
-  transition: background 0.2s ease;
-}
-a.code-line-link:hover {
-  background: rgba(56, 189, 248, 0.07);
-}
-a.code-line-link:hover .code-token.key {
-  color: var(--accent);
-}
-.code-line-arrow {
-  opacity: 0;
-  margin-left: 0.5rem;
-  color: var(--accent);
+.proof-link {
   display: inline-flex;
   align-items: center;
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  gap: 0.3rem;
+  padding: 0.35rem 0;
+  font-size: 0.82rem;
+  color: #a9b6c8;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
 }
-.code-line-arrow svg {
-  width: 13px;
-  height: 13px;
-}
-a.code-line-link:hover .code-line-arrow {
-  opacity: 1;
-  transform: translate(2px, -2px);
-}
-
-.line-number {
-  color: rgba(255, 255, 255, 0.15);
-  width: 1.75rem;
-  display: inline-block;
-  user-select: none;
-  text-align: right;
-  margin-right: 1rem;
-}
-
-.code-indent {
-  display: inline-block;
-  width: 1.25rem;
-}
-
-/* Tokens */
-.code-token.bracket {
-  color: #e2e8f0;
-}
-
-.code-token.key {
-  color: var(--accent); /* Cyan */
-}
-
-.code-token.colon {
-  color: #abb2bf;
-  margin-right: 0.25rem;
-}
-
-.code-token.string {
-  color: var(--purple); /* Purple gradient-like highlight */
-  font-weight: 500;
-}
-
-.code-token.number {
-  color: #38bdf8;
-  font-weight: bold;
-}
-
-.code-token.comma {
-  color: #abb2bf;
-}
-
-.code-token.comment {
-  color: var(--text-muted);
-  font-style: italic;
-  font-size: 0.8em;
-  margin-left: 0.5rem;
-}
-
-/* Inline Progress Bar */
-.code-inline-bar-wrapper {
-  margin-left: 4.25rem;
-  margin-top: 0.35rem;
-  margin-bottom: 0.65rem;
-  width: min(240px, 75%);
-}
-
-.code-inline-bar-track {
-  height: 4px;
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 4px;
-  overflow: hidden;
-  position: relative;
-}
-
-.code-inline-bar-fill {
-  height: 100%;
-  width: 0;
-  background: linear-gradient(90deg, var(--accent) 0%, var(--purple) 100%);
-  border-radius: 4px;
-  box-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
-}
-
-/* Kept for a possible revert to the terminal/profile.json concept — unused for now */
-.about-visual {
-  padding: 2.5rem;
-  border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.015);
-  backdrop-filter: blur(12px);
-  border-radius: 1.5rem;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-  position: relative;
-  overflow: hidden;
-}
-.about-visual::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(135deg, rgba(56, 189, 248, 0.03) 0%, rgba(129, 140, 248, 0.03) 100%);
-  pointer-events: none;
-}
-.about-visual-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.65rem;
-  letter-spacing: 0.25em;
+.proof-link:hover { color: var(--accent); }
+.proof-link:focus-visible {
   color: var(--accent);
-  text-transform: uppercase;
-  margin-bottom: 1.5rem;
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
-.terminal-line {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.72rem;
-  color: var(--text-muted);
-  line-height: 2.2;
-  padding: 0.2rem 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
-}
-.terminal-line .cmd {
-  color: var(--accent);
-  margin-right: 0.5rem;
-}
-.terminal-line .val {
-  color: var(--text-main);
+.proof-link svg { flex-shrink: 0; }
+/* Short laptop screens (1366x640): tighter rows so the whole ledger fits. */
+@media (min-width: 769px) and (max-height: 760px) {
+  .proof-ledger { margin-top: 1.5rem; }
+  .proof-row { padding: 0.45rem 0; }
 }
 
 /* ─── FOOTER / CONTACT ─── */
@@ -2580,21 +2363,6 @@ a.code-line-link:hover .code-line-arrow {
     margin: 0 0.3rem;
   }
 
-  /* Proven-by-code proof rows — no hover on touch, so make the
-     icon itself always visible (more prominent) instead of hover-only.
-     No background/border here — keeps line-number column aligned. */
-  .code-line-arrow {
-    opacity: 0.8;
-  }
-  .code-line-arrow svg {
-    width: 15px;
-    height: 15px;
-  }
-  a.code-line-link:active .code-line-arrow {
-    opacity: 1;
-    transform: translate(2px, -2px);
-  }
-
   .stats-grid { grid-template-columns:repeat(2,1fr); }
   .stat-item { border-right:none!important; border-bottom:1px solid var(--border); }
   .about-flow-section {
@@ -2602,6 +2370,9 @@ a.code-line-link:hover .code-line-arrow {
     padding: 2rem 1.25rem !important;
     align-items: center;
   }
+  /* Panel 03 holds the proof ledger and is taller than a phone screen, so
+     centring cannot push it below the fixed header: give it header clearance. */
+  .about-panel-deep { padding-top: 6.5rem !important; }
   .about-flow-label { margin-bottom: 0.75rem; }
   .about-flow-heading { margin-bottom: 0.75rem; font-size: clamp(1.8rem, 6vw, 2.5rem); }
   .about-flow-body { font-size: 0.9rem; line-height: 1.5; margin-bottom: 0.75rem; }
@@ -2628,28 +2399,18 @@ a.code-line-link:hover .code-line-arrow {
     border-left: none;
   }
   .pipeline-node-marker { top: 0; left: 0; transform: none; }
-  .code-editor-header {
-    padding: 0.75rem 1rem;
+  .proof-ledger { margin-top: 1.25rem; }
+  .proof-row {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    column-gap: 1rem;
+    align-items: start;
+    padding: 0.7rem 0;
   }
-  .code-editor-tabs {
-    position: static !important;
-    transform: none !important;
-  }
-  .code-editor-body {
-    padding: 1.25rem 1rem;
-    font-size: 0.72rem;
-    overflow-x: hidden;
-  }
-  .code-editor-dots {
-    display: none;
-  }
-  .code-token.comment {
-    display: none;
-  }
-  .code-inline-bar-wrapper {
-    margin-left: 2.75rem;
-    width: calc(100% - 2.75rem);
-  }
+  .proof-num { font-size: 1.45rem; padding-top: 0.1rem; }
+  .proof-label { font-size: 0.9rem; }
+  .proof-sub { font-size: 0.78rem; }
+  .proof-links { grid-column: 2; justify-content: flex-start; margin-top: 0.15rem; }
+  .proof-link { font-size: 0.78rem; padding: 0.3rem 0; }
   .footer-contact-grid { grid-template-columns:1fr; gap:3rem; }
   .footer-closing { flex-direction:column; align-items:flex-start; }
   .footer-closing-right { gap:2.5rem; }
@@ -2865,7 +2626,11 @@ body { background: var(--bg-deep); }
   .about-flow-body-sub { font-size: clamp(0.95rem, calc(0.95rem + (100vw - 1600px) * 0.0035), 1.15rem); }
   .pipeline-node-label { font-size: clamp(0.8rem, calc(0.8rem + (100vw - 1600px) * 0.0015), 0.95rem); }
   .pipeline-node-desc { font-size: clamp(0.82rem, calc(0.82rem + (100vw - 1600px) * 0.003), 1.05rem); }
-  .about-stats-glass .code-editor-body { font-size: clamp(0.9rem, calc(0.9rem + (100vw - 1600px) * 0.002), 1.05rem); }
+  .proof-row { grid-template-columns: clamp(7rem, calc(7rem + (100vw - 1600px) * 0.02), 9rem) minmax(0, 1fr) auto; }
+  .proof-num { font-size: clamp(2rem, calc(2rem + (100vw - 1600px) * 0.012), 2.75rem); }
+  .proof-label { font-size: clamp(1rem, calc(1rem + (100vw - 1600px) * 0.004), 1.2rem); }
+  .proof-sub { font-size: clamp(0.85rem, calc(0.85rem + (100vw - 1600px) * 0.003), 1rem); }
+  .proof-link { font-size: clamp(0.82rem, calc(0.82rem + (100vw - 1600px) * 0.002), 0.95rem); }
 }
 
 /* ─── REDUCED MOTION ─── */
