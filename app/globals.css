@@ -2643,3 +2643,11 @@ body { background: var(--bg-deep); }
   }
   .cursor-glow-blob { display: none !important; }
 }
+/* Phones with reduced motion: panel 02 never fades (no scrub), so panel 03
+   covers it with a solid top edge instead of a transparent fade. */
+@media (prefers-reduced-motion: reduce) and (max-width: 768px) {
+  .about-panel-deep {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
