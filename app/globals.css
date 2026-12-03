@@ -2839,6 +2839,35 @@ body { background: var(--bg-deep); }
   margin-right: auto;
 }
 
+/* ─── ABOUT: LARGE SCREENS ───
+   Each panel fills the screen and centres its content, so the next panel
+   only appears once the current one is fully shown. Laptops (1366) and
+   phones never match these queries, so they keep the layout above. */
+@media (min-width: 1400px) {
+  .about-flow-section,
+  .about-panel-invert {
+    min-height: 100svh;
+    align-items: center;
+    padding-top: 6.5rem;
+    padding-bottom: 2rem;
+  }
+}
+/* From 1600px wide, grow the column and type gradually (equal to the base
+   sizes at exactly 1600px, capped around 2270px). */
+@media (min-width: 1600px) {
+  .about-flow-inner { max-width: clamp(900px, calc(900px + (100vw - 1600px) * 0.45), 1200px); }
+  .about-flow-label { font-size: clamp(0.68rem, calc(0.68rem + (100vw - 1600px) * 0.0012), 0.8rem); }
+  .about-flow-heading { font-size: clamp(4rem, calc(4rem + (100vw - 1600px) * 0.03), 5.25rem); }
+  .about-flow-body {
+    font-size: clamp(1.05rem, calc(1.05rem + (100vw - 1600px) * 0.004), 1.3rem);
+    max-width: clamp(640px, calc(640px + (100vw - 1600px) * 0.3), 840px);
+  }
+  .about-flow-body-sub { font-size: clamp(0.95rem, calc(0.95rem + (100vw - 1600px) * 0.0035), 1.15rem); }
+  .pipeline-node-label { font-size: clamp(0.8rem, calc(0.8rem + (100vw - 1600px) * 0.0015), 0.95rem); }
+  .pipeline-node-desc { font-size: clamp(0.82rem, calc(0.82rem + (100vw - 1600px) * 0.003), 1.05rem); }
+  .about-stats-glass .code-editor-body { font-size: clamp(0.9rem, calc(0.9rem + (100vw - 1600px) * 0.002), 1.05rem); }
+}
+
 /* ─── REDUCED MOTION ─── */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
