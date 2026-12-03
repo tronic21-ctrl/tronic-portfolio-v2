@@ -634,6 +634,7 @@ export default function Portfolio() {
       // stacking on top of it within this flow, so it stays a normal,
       // unpinned section.
       const aboutPanels = gsap.utils.toArray<HTMLElement>(".about-flow-section");
+      const isPhone = window.matchMedia("(max-width: 768px)").matches;
 
       aboutPanels.forEach((panel, i) => {
         const isLast = i === aboutPanels.length - 1;
@@ -650,14 +651,19 @@ export default function Portfolio() {
 
         // Card stack transition (opacity + scale scrub) is active on both mobile and desktop
         if (reduceMotion) return;
+        // On phones, panel 03 (proof ledger) starts below the header, which
+        // leaves panel 02's label readable through panel 03's faded top edge.
+        // There, panel 02 fades out completely, finishing before panel 03
+        // settles. Laptop and desktop keep the original 0.25 over the full pin.
+        const fadeOut = isPhone && i === aboutPanels.length - 2;
         const inner = panel.querySelector(".about-flow-inner");
         gsap.to(inner, {
-          scale: 0.88, opacity: 0.25, ease: "none",
+          scale: 0.88, opacity: fadeOut ? 0 : 0.25, ease: "none",
           transformOrigin: "bottom left",
           scrollTrigger: {
             trigger: panel,
             start: "top top",
-            end: () => "+=" + window.innerHeight,
+            end: () => "+=" + window.innerHeight * (fadeOut ? 0.8 : 1),
             scrub: true,
           },
         });
