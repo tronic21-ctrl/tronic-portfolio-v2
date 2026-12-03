@@ -51,7 +51,15 @@ export const translations = {
         label: "03 - TRACK RECORD",
         headingPre: "PROVEN",
         headingAccent: "BY CODE.",
-        verifiedBadge: "Verified",
+        // Matched by index to PROOF_ROWS in page.tsx. links[j] is the text of PROOF_ROWS[i].links[j].
+        rows: [
+          { label: "Foundry tests passing", sub: "BanSOSChain\u00a022 · TronicLens\u00a0107 · Kocok\u00a0186", links: ["bansoschain", "foundry-troniclens", "kocok"] },
+          { label: "Line and branch coverage, BanSOSChain contracts", sub: "Both contracts, forge coverage", links: ["GitHub"] },
+          { label: "Line coverage, TronicLens contracts", sub: "foundry-troniclens, forge coverage", links: ["GitHub"] },
+          { label: "Contracts verified on BscScan Testnet", sub: "BanSOSChain", links: ["DisbursementPool", "BeneficiaryRegistry"] },
+          { label: "Contract verified on QIE Mainnet", sub: "Kocok", links: ["QIE explorer"] },
+          { label: "Contract balance after 3 rounds", sub: "Kocok mainnet test with my own wallets", links: ["QIE explorer"] },
+        ],
       },
     },
     stats: {
@@ -228,7 +236,14 @@ export const translations = {
         label: "03 - REKAM JEJAK",
         headingPre: "TERBUKTI",
         headingAccent: "DENGAN KODE.",
-        verifiedBadge: "Terverifikasi",
+        rows: [
+          { label: "Tes Foundry lulus", sub: "BanSOSChain\u00a022 · TronicLens\u00a0107 · Kocok\u00a0186", links: ["bansoschain", "foundry-troniclens", "kocok"] },
+          { label: "Line dan branch coverage kontrak BanSOSChain", sub: "Kedua kontrak, forge coverage", links: ["GitHub"] },
+          { label: "Line coverage kontrak TronicLens", sub: "foundry-troniclens, forge coverage", links: ["GitHub"] },
+          { label: "Kontrak terverifikasi di BscScan Testnet", sub: "BanSOSChain", links: ["DisbursementPool", "BeneficiaryRegistry"] },
+          { label: "Kontrak terverifikasi di QIE Mainnet", sub: "Kocok", links: ["Explorer QIE"] },
+          { label: "Saldo kontrak setelah 3 putaran", sub: "Uji Kocok di mainnet dengan dompet saya sendiri", links: ["Explorer QIE"] },
+        ],
       },
     },
     stats: {
