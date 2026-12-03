@@ -85,7 +85,7 @@ const PROJECTS = [
   {
     num: "05.",
     tagsString: "React - Vite - CoinGecko API - CSS Grid",
-    pills: ["React", "CoinGecko", "Vite", "2025"],
+    pills: ["React", "CoinGecko", "Vite", "2026"],
     link: "https://github.com/tronic21-ctrl/crypto-tracker",
     live: "https://crypto-tracker-pi-silk.vercel.app",
     imgMain: "/crypto-tracker.png",
@@ -113,6 +113,8 @@ type Skill = {
   img?: string;
   tint?: boolean;
   tintDark?: boolean;
+  // Light disc behind a logo that has no official dark-background version (keeps the logo's colours untouched).
+  plate?: boolean;
 };
 
 const SKILLS: Skill[] = [
@@ -132,7 +134,7 @@ const SKILLS: Skill[] = [
   // Blockchain / Web3
   { name:"Solidity",       color:"#627eea", cat:"Blockchain",  level:"intermediate", img:"https://cdn.simpleicons.org/solidity/627eea" },
   { name:"BNB Chain",      color:"#f0b90b", cat:"Blockchain",  level:"intermediate", img: "/bnb-chain-logo.png" },
-  { name:"QIE Blockchain", color:"#ee1063", cat:"Blockchain",  level:"beginner",     img: "/qie-logo.png" },
+  { name:"QIE Blockchain", color:"#ee1063", cat:"Blockchain",  level:"beginner",     img: "/qie-logo.png", plate: true },
   { name:"Foundry",        color:"#38bdf8", cat:"Blockchain",  level:"intermediate", img: "/foundry-logo.png" },
   { name:"Hardhat",        color:"#fff100", cat:"Blockchain",  level:"beginner",     img: "/hardhat.svg" },
   { name:"OpenZeppelin",   color:"#4f56fa", cat:"Blockchain",  level:"intermediate", img: "/openzeppelin-logo.svg" },
@@ -166,7 +168,7 @@ const SKILLS: Skill[] = [
 function SkillIcon({ skill }: { skill: Skill }) {
   if (skill.img) {
     return (
-      <div className="skill-icon">
+      <div className={skill.plate ? "skill-icon skill-icon-plate" : "skill-icon"}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={skill.img}

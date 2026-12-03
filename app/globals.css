@@ -1340,6 +1340,14 @@ h1,h2,h3,h4 { font-family:'Space Grotesk',sans-serif; }
   height: 100%;
 }
 
+/* QIE's brand kit has no dark-background logo and forbids recolouring,
+   so the original logo sits on a cream disc the same 40px size. */
+.skill-icon-plate {
+  background: #f6efe2;
+  border-radius: 50%;
+  padding: 3px;
+}
+
 @media (max-width: 768px) {
   .skills-row-v2 {
     grid-template-columns: 1fr;
