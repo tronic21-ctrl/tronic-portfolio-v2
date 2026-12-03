@@ -30,7 +30,8 @@ const MONTHS_SELF_TAUGHT = (() => {
 
 // Optional proof link per Journey item, by index (language-neutral).
 const JOURNEY_LINKS: Record<number, { href: string; label: { en: string; id: string } }> = {
-  4: { href: "/certificate-web3-workshop.pdf", label: { en: "View certificate", id: "Lihat sertifikat" } },
+  4: { href: "/certificate-web3-workshop.pdf", label: { en: "Workshop certificate", id: "Sertifikat workshop" } },
+  5: { href: "/certificate-hackathon-participant.pdf", label: { en: "Participant certificate", id: "Sertifikat peserta" } },
 };
 
 const ABOUT_METRICS = [

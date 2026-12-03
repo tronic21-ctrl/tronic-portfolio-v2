@@ -96,6 +96,12 @@ export const translations = {
           desc: "Took part in the nine-session online workshop series of the Indonesia Web3 Hackathon 2026, mentored by Dev Web3 Jogja: Web3 fundamentals, smart contract development, AI x Web3, and preparing a hackathon project. Built a bounty-board dApp as practice. Certificate of participation issued.",
         },
         {
+          role: "Indonesia Web3 Hackathon 2026",
+          company: "Solo project · BanSOSChain",
+          date: "Sep - Oct 2026",
+          desc: "Built and submitted BanSOSChain, a social aid audit trail with two verified contracts on BNB Chain Testnet. Received a participant certificate on 5 Nov 2026.",
+        },
+        {
           role: "IT Assistant Intern",
           company: "BPS Kota Tual · MagangHub Batch 2",
           date: "Sep 2026 - Mar 2027",
@@ -265,6 +271,12 @@ export const translations = {
           company: "Binance Academy · BNB Chain · Coinvestasi",
           date: "Jul - Agu 2026",
           desc: "Berpartisipasi dalam rangkaian workshop online Indonesia Web3 Hackathon 2026 dengan mentoring Dev Web3 Jogja: fundamental Web3, pengembangan smart contract, AI x Web3, dan persiapan proyek hackathon. Membangun dApp bounty board sebagai latihan. Sertifikat partisipasi diterbitkan.",
+        },
+        {
+          role: "Indonesia Web3 Hackathon 2026",
+          company: "Proyek solo · BanSOSChain",
+          date: "Sep - Okt 2026",
+          desc: "Membangun dan mengirim BanSOSChain, jejak audit bantuan sosial dengan dua kontrak terverifikasi di BNB Chain Testnet. Menerima sertifikat peserta pada 5 Nov 2026.",
         },
         {
           role: "Asisten Pranata Komputer (Magang)",
