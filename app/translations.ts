@@ -119,7 +119,7 @@ export const translations = {
       items: [
         {
           title: "KOCOK: ON-CHAIN ARISAN ON QIE MAINNET",
-          desc: "A contract with no admin holds contributions and collateral, and keeps part of each payout until the winner's later contributions are covered. Members draw together with sealed envelopes (EIP-712 commit-reveal). Mainnet test group 1 (my own wallets) finished 3 rounds: each paid 4 QUSDC and got 3.97 back, contract balance 0. Submitted to QIE Hackathon 3.0, results on 10 Dec 2026.",
+          desc: "A contract with no admin holds contributions and collateral, and keeps part of each payout until the winner's later contributions are covered. Members draw together with sealed envelopes (EIP-712 commit-reveal). A 3-round mainnet test with my own wallets ended with a contract balance of 0.",
         },
         {
           title: "BANSOSCHAIN: SOCIAL AID AUDIT TRAIL",
@@ -290,7 +290,7 @@ export const translations = {
       items: [
         {
           title: "KOCOK: ARISAN ON-CHAIN DI QIE MAINNET",
-          desc: "Kontrak tanpa admin memegang setoran dan jaminan, serta menahan sebagian hadiah sampai sisa setoran pemenang tertutup. Anggota mengocok bersama dengan amplop rahasia (commit-reveal EIP-712). Grup uji 1 di mainnet (dompet sendiri) selesai 3 putaran: tiap anggota setor 4 QUSDC dan menerima kembali 3,97, saldo kontrak akhir 0. Submission QIE Hackathon 3.0, hasil 10 Des 2026.",
+          desc: "Kontrak tanpa admin memegang setoran dan jaminan, serta menahan sebagian hadiah sampai sisa setoran pemenang tertutup. Anggota mengocok bersama dengan amplop rahasia (commit-reveal EIP-712). Uji 3 putaran di mainnet dengan dompet saya sendiri selesai dengan saldo kontrak 0.",
         },
         {
           title: "BANSOSCHAIN: JEJAK AUDIT BANSOS",
