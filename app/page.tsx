@@ -16,10 +16,10 @@ gsap.registerPlugin(ScrollTrigger);
 
 /* ─── DATA ─── */
 const STATS = [
-  { num: 129, suffix: "" },
-  { num: 5,   suffix: "" },
+  { num: 315, suffix: "" },
+  { num: 6,   suffix: "" },
   { num: 4,   suffix: "" },
-  { num: 9,   suffix: "" },
+  { num: 11,  suffix: "" },
 ];
 
 // Calendar months since April 2026 (month index 3), so it never goes stale.
@@ -39,14 +39,24 @@ const ABOUT_METRICS = [
   { num: 100, label: "Line Coverage (BanSOSChain)", unit: "%",   isPercent: true },
   { num: 98,  label: "Line Coverage (TronicLens)",  unit: "%",   isPercent: true },
   { num: 2,   label: "Smart Contracts Verified",    unit: "",    isPercent: false },
+  { num: 1,   label: "Verified on QIE Mainnet (Kocok)", unit: "", isPercent: false },
 ];
 
 /* NOTE: `title` and `desc` now live in translations.ts under
    `projects.items[i]` (matched by array index), so they translate
    per language. Everything else here is language-neutral data. */
 const PROJECTS = [
-    {
+  {
     num: "01.",
+    tagsString: "Solidity - Foundry - OpenZeppelin - EIP-712 - React - Vite - viem - GSAP - Node.js - SQLite - Telegram Bot API - QIE Mainnet",
+    pills: ["Solidity", "EIP-712", "QIE Mainnet", "2026"],
+    link: "https://github.com/tronic21-ctrl/kocok",
+    live: "https://kocokarisan-mainnet.vercel.app",
+    imgMain: "/kocok-landing.png",
+    imgSub: "/kocok-phone.png"
+  },
+  {
+    num: "02.",
     tagsString: "Solidity - Foundry - Next.js - Ponder - Gemini - Reown AppKit - BNB Chain Testnet",
     pills: ["Solidity", "Ponder", "Gemini", "2026"],
     link: "https://github.com/tronic21-ctrl/bansoschain",
@@ -55,7 +65,7 @@ const PROJECTS = [
     imgSub: "/bansoschain-mobile.png"
   },
   {
-    num: "02.",
+    num: "03.",
     tagsString: "The Graph - Chainlink - 0G Storage - 0G Compute - Solidity - React - Foundry",
     pills: ["The Graph", "Chainlink", "0G", "2026"],
     link: "https://github.com/tronic21-ctrl/troniclens",
@@ -64,7 +74,7 @@ const PROJECTS = [
     imgSub: "/troniclens-staking.png"
   },
   {
-    num: "03.",
+    num: "04.",
     tagsString: "Dune Analytics - React - Vite - Wagmi - Sepolia",
     pills: ["Dune API", "React", "Wagmi", "2026"],
     link: "https://github.com/tronic21-ctrl/defi-dashboard",
@@ -73,7 +83,7 @@ const PROJECTS = [
     imgSub: "/defi-connect.png"
   },
   {
-    num: "04.",
+    num: "05.",
     tagsString: "React - Vite - CoinGecko API - CSS Grid",
     pills: ["React", "CoinGecko", "Vite", "2025"],
     link: "https://github.com/tronic21-ctrl/crypto-tracker",
@@ -82,7 +92,7 @@ const PROJECTS = [
     imgSub: "/crypto-tracker.png"
   },
   {
-    num: "05.",
+    num: "06.",
     tagsString: "",
     pills: [],
     link: "#",
@@ -114,9 +124,15 @@ const SKILLS: Skill[] = [
   { name:"Next.js",        color:"#e2e8f0", cat:"Frontend",    level:"intermediate", svg: <svg viewBox="0 0 24 24" fill="#e2e8f0"><path d="M11.572 0c-.176 0-.31.001-.358.007a19.76 19.76 0 0 1-.364.033C7.443.346 4.25 2.185 2.228 5.012a11.875 11.875 0 0 0-2.119 5.243c-.096.659-.108.854-.108 1.747s.012 1.089.108 1.748c.652 4.506 3.86 8.292 8.209 9.695.779.25 1.6.422 2.534.525.363.04 1.935.04 2.299 0 1.611-.178 2.977-.577 4.323-1.264.207-.106.247-.134.219-.158-.02-.013-.9-1.193-1.955-2.62l-1.919-2.592-2.404-3.558a338.739 338.739 0 0 0-2.422-3.556c-.009-.002-.018 1.579-.023 3.51-.007 3.38-.01 3.515-.052 3.595a.426.426 0 0 1-.206.214c-.075.037-.14.044-.495.044H7.81l-.108-.068a.438.438 0 0 1-.157-.171l-.05-.106.006-4.703.007-4.705.072-.092a.645.645 0 0 1 .174-.143c.096-.047.134-.051.54-.051.478 0 .558.018.682.154.035.038 1.337 1.999 2.895 4.361a10760.433 10760.433 0 0 0 4.735 7.17l1.9 2.879.096-.063a12.317 12.317 0 0 0 2.466-2.163 11.944 11.944 0 0 0 2.824-6.134c.096-.66.108-.854.108-1.748 0-.893-.012-1.088-.108-1.747-.652-4.506-3.859-8.292-8.208-9.695a12.597 12.597 0 0 0-2.499-.523A33.119 33.119 0 0 0 11.573 0zm4.069 7.217c.347 0 .408.005.486.047a.473.473 0 0 1 .237.277c.018.06.023 1.365.018 4.304l-.006 4.218-.744-1.14-.746-1.14v-3.066c0-1.982.01-3.097.023-3.15a.478.478 0 0 1 .233-.296c.096-.05.13-.054.499-.054z"/></svg> },
   { name:"Vite",           color:"#646cff", cat:"Frontend",    level:"intermediate", svg: <svg viewBox="0 0 24 24" fill="#646cff"><path d="M12 0L1.605 21.173h4.6L12 8.131l5.795 13.042h4.6L12 0z"/></svg> },
   { name:"Framer Motion",  color:"#0055ff", cat:"Frontend",    level:"intermediate", svg: <svg viewBox="0 0 24 24" fill="#0055ff"><path d="M4 0h16v8h-8zM4 8h8l8 8H4zM4 16h8v8z"/></svg> },
+  { name:"GSAP",           color:"#0ae448", cat:"Frontend",    level:"intermediate", img:"https://cdn.simpleicons.org/gsap" },
+  // Backend
+  { name:"Node.js",        color:"#5fa04e", cat:"Backend",     level:"beginner",     img:"https://cdn.simpleicons.org/nodedotjs/5FA04E" },
+  { name:"SQLite",         color:"#0f80cc", cat:"Backend",     level:"beginner",     img:"https://cdn.simpleicons.org/sqlite/0F80CC" },
+  { name:"Telegram Bot API", color:"#26a5e4", cat:"Backend",   level:"beginner",     img:"https://cdn.simpleicons.org/telegram/26A5E4" },
   // Blockchain / Web3
   { name:"Solidity",       color:"#627eea", cat:"Blockchain",  level:"intermediate", img:"https://cdn.simpleicons.org/solidity/627eea" },
   { name:"BNB Chain",      color:"#f0b90b", cat:"Blockchain",  level:"intermediate", img: "/bnb-chain-logo.png" },
+  { name:"QIE Blockchain", color:"#ee1063", cat:"Blockchain",  level:"beginner",     img: "/qie-logo.png" },
   { name:"Foundry",        color:"#38bdf8", cat:"Blockchain",  level:"intermediate", img: "/foundry-logo.png" },
   { name:"Hardhat",        color:"#fff100", cat:"Blockchain",  level:"beginner",     img: "/hardhat.svg" },
   { name:"OpenZeppelin",   color:"#4f56fa", cat:"Blockchain",  level:"intermediate", img: "/openzeppelin-logo.svg" },
@@ -988,6 +1004,7 @@ export default function Portfolio() {
                   <span className="code-token key">&quot;verified_contracts&quot;</span>
                   <span className="code-token colon">:</span>{" "}
                   <span className="code-token number amn-4">0</span>
+                  <span className="code-token comma">,</span>
                   <span className="code-token comment">{" // BanSOSChain, BscScan Testnet"}</span>
                   <span className="code-line-arrow">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
@@ -998,8 +1015,30 @@ export default function Portfolio() {
                   </span>
                 </a>
 
-                <div className="code-line">
+                {/* Kocok: verified contract on QIE Mainnet */}
+                <a
+                  href="https://mainnet.qie.digital/address/0x1De5501321A6AE82Dc24cd7Aa9F34d2bC2d8bdCe"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="code-line code-line-link"
+                >
                   <span className="line-number">07</span>
+                  <span className="code-indent">  </span>
+                  <span className="code-token key">&quot;qie_mainnet_verified&quot;</span>
+                  <span className="code-token colon">:</span>{" "}
+                  <span className="code-token number amn-5">0</span>
+                  <span className="code-token comment">{" // Kocok, QIE Mainnet explorer"}</span>
+                  <span className="code-line-arrow">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </span>
+                </a>
+
+                <div className="code-line">
+                  <span className="line-number">08</span>
                   <span className="code-token bracket">{"}"}</span>
                 </div>
               </div>
@@ -1235,7 +1274,7 @@ export default function Portfolio() {
         </div>
 
         <div className="skills-container-v2">
-          {(["Frontend", "Blockchain", "Protocols", "Economics", "Editing"] as const).map((cat) => {
+          {(["Frontend", "Backend", "Blockchain", "Protocols", "Economics", "Editing"] as const).map((cat) => {
             const catSkills = SKILLS.filter(s => s.cat === cat);
             return (
               <div className="skills-row-v2" key={cat}>

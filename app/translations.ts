@@ -43,7 +43,7 @@ export const translations = {
         body: "My strategic focus is building at the intersection of protocol economics and on-chain analytics. I develop secure full-stack dApps using Solidity and React, and construct deep indexing pipelines to decode raw blockchain logs into structured, actionable economic insights.",
         valueCards: [
           { title: "VERIFY",  desc: "Each smart contract undergoes line-by-line review and testing prior to deployment, requiring the same level of rigor as testing regression models for complex cases." },
-          { title: "BUILD",   desc: "From SimpleBank to BanSOSChain, live projects shipped end-to-end, self-taught from zero in April 2026." },
+          { title: "BUILD",   desc: "From SimpleBank to Kocok on QIE Mainnet, live projects shipped end-to-end, self-taught from zero in April 2026." },
           { title: "ANALYZE", desc: "DeFi analytics isn't just dashboards, it's reading on-chain data the way an economist reads market signals." },
         ],
       },
@@ -56,10 +56,10 @@ export const translations = {
     },
     stats: {
       items: [
-        { label: "Tests Passing",        sublabel: "BanSOSChain 22 · TronicLens 107" },
-        { label: "Projects Built",       sublabel: "4 live demos · 1 internship" },
+        { label: "Tests Passing",        sublabel: "BanSOSChain 22 · TronicLens 107 · Kocok 186" },
+        { label: "Projects Built",       sublabel: "5 live demos · 1 internship" },
         { label: "Protocols & Tools",    sublabel: "The Graph · Chainlink · 0G · Ponder" },
-        { label: "Contracts Deployed",   sublabel: "Sepolia + BNB Testnet" },
+        { label: "Contracts Deployed",   sublabel: "QIE Mainnet + Testnet · Sepolia · BNB Testnet" },
       ],
     },
     journey: {
@@ -87,7 +87,7 @@ export const translations = {
           role: "Web Development & Web3 Journey",
           company: "Self-Directed",
           date: "Mar 2026 - Present",
-          desc: "Started learning web development from scratch (HTML, CSS, JavaScript, React). Now building production-grade smart contracts with NatSpec documentation, security patterns (ReentrancyGuard, CEI), Foundry testing, and integrating DeFi protocols (The Graph, Chainlink, 0G Storage, 0G Compute).",
+          desc: "Started learning web development from scratch (HTML, CSS, JavaScript, React). Now building smart contracts with NatSpec documentation, security patterns (ReentrancyGuard, CEI), Foundry testing, and integrating DeFi protocols (The Graph, Chainlink, 0G Storage, 0G Compute).",
         },
         {
           role: "Web3 Workshop Series",
@@ -101,16 +101,26 @@ export const translations = {
           date: "Sep 2026 - Mar 2027",
           desc: "Six-month internship through MagangHub Batch 2, from 21 September 2026 to 20 March 2027, as Asisten Pranata Komputer at Statistics Indonesia (BPS) Kota Tual.",
         },
+        {
+          role: "QIE Hackathon 3.0",
+          company: "Solo project · Kocok",
+          date: "Nov 2026",
+          desc: "Deployed and verified the Kocok contract on QIE Mainnet on 24 Nov 2026, ran a 3-round test group with my own wallets, and submitted on 30 Nov 2026. Results are announced on 10 Dec 2026. Implementation was assisted by Claude Code, an AI coding tool, under my review.",
+        },
       ],
     },
     projectsIntro: {
       sectionLabel: "Projects",
       titlePre: "SELECTED",
       titleAccent: "PROJECTS",
-      desc: "From hackathon builds to an internship project. Four of them are live, each built end-to-end from architecture to deployment.",
+      desc: "From hackathon builds to an internship project. Five of them are live, and Kocok, built for QIE Hackathon 3.0, runs on QIE Mainnet. Each one is built end-to-end from architecture to deployment.",
     },
    projects: {
       items: [
+        {
+          title: "KOCOK: ON-CHAIN ARISAN ON QIE MAINNET",
+          desc: "A contract with no admin holds contributions and collateral, and keeps part of each payout until the winner's later contributions are covered. Members draw together with sealed envelopes (EIP-712 commit-reveal). Mainnet test group 1 (my own wallets) finished 3 rounds: each paid 4 QUSDC and got 3.97 back, contract balance 0. Submitted to QIE Hackathon 3.0, results on 10 Dec 2026.",
+        },
         {
           title: "BANSOSCHAIN: SOCIAL AID AUDIT TRAIL",
           desc: "Every step from application to disbursement is recorded on-chain and checkable by anyone. Two verified contracts on BNB Chain Testnet, a Ponder indexer, and AI eligibility review with human oversight. Indonesia Web3 Hackathon 2026 submission.",
@@ -204,7 +214,7 @@ export const translations = {
         body: "Fokus strategis saya adalah membangun di persimpangan ekonomi protokol dan analitik on-chain. Saya mengembangkan dApp full-stack yang aman menggunakan Solidity dan React, serta membangun pipeline indexing mendalam untuk mengurai log blockchain mentah menjadi wawasan ekonomi yang terstruktur dan bernilai.",
         valueCards: [
           { title: "VERIFIKASI", desc: "Setiap smart contract diperiksa baris demi baris kemudian testing sebelum deploy, dengan ketelitian yang sama seperti menguji model regresi untuk kasus kompleks." },
-          { title: "BANGUN",     desc: "Dari SimpleBank hingga BanSOSChain, proyek live dirilis end-to-end, belajar otodidak dari nol sejak April 2026." },
+          { title: "BANGUN",     desc: "Dari SimpleBank hingga Kocok di QIE Mainnet, proyek live dirilis end-to-end, belajar otodidak dari nol sejak April 2026." },
           { title: "ANALISIS",  desc: "Analitik DeFi bukan sekadar dashboard, melainkan cara membaca data on-chain layaknya ekonom membaca sinyal pasar." },
         ],
       },
@@ -217,10 +227,10 @@ export const translations = {
     },
     stats: {
       items: [
-        { label: "Test Lulus",            sublabel: "BanSOSChain 22 · TronicLens 107" },
-        { label: "Proyek Dibangun",       sublabel: "4 demo live · 1 magang" },
+        { label: "Test Lulus",            sublabel: "BanSOSChain 22 · TronicLens 107 · Kocok 186" },
+        { label: "Proyek Dibangun",       sublabel: "5 demo live · 1 magang" },
         { label: "Protokol & Tool",       sublabel: "The Graph · Chainlink · 0G · Ponder" },
-        { label: "Kontrak Di-deploy",     sublabel: "Sepolia + BNB Testnet" },
+        { label: "Kontrak Di-deploy",     sublabel: "QIE Mainnet + Testnet · Sepolia · BNB Testnet" },
       ],
     },
     journey: {
@@ -248,7 +258,7 @@ export const translations = {
           role: "Perjalanan Web Development & Web3",
           company: "Belajar otodidak",
           date: "Mar 2026 - Sekarang",
-          desc: "Mulai belajar web development dari nol (HTML, CSS, JavaScript, React). Kini membangun smart contract tingkat produksi dengan dokumentasi NatSpec, pola keamanan (ReentrancyGuard, CEI), testing Foundry, dan integrasi protokol DeFi (The Graph, Chainlink, 0G Storage, 0G Compute).",
+          desc: "Mulai belajar web development dari nol (HTML, CSS, JavaScript, React). Kini membangun smart contract dengan dokumentasi NatSpec, pola keamanan (ReentrancyGuard, CEI), testing Foundry, dan integrasi protokol DeFi (The Graph, Chainlink, 0G Storage, 0G Compute).",
         },
         {
           role: "Seri Workshop Web3",
@@ -262,16 +272,26 @@ export const translations = {
           date: "Sep 2026 - Mar 2027",
           desc: "Magang enam bulan melalui program MagangHub Batch 2, 21 September 2026 sampai 20 Maret 2027, sebagai Asisten Pranata Komputer di Badan Pusat Statistik (BPS) Kota Tual.",
         },
+        {
+          role: "QIE Hackathon 3.0",
+          company: "Proyek solo · Kocok",
+          date: "Nov 2026",
+          desc: "Deploy dan verifikasi kontrak Kocok di QIE Mainnet pada 24 Nov 2026, menjalankan grup uji 3 putaran dengan dompet sendiri, lalu submit pada 30 Nov 2026. Hasil diumumkan 10 Des 2026. Implementasi dibantu Claude Code, alat AI untuk coding, di bawah review saya.",
+        },
       ],
     },
     projectsIntro: {
       sectionLabel: "Proyek",
       titlePre: "PROYEK",
       titleAccent: "TERPILIH",
-      desc: "Dari proyek hackathon hingga proyek magang. Empat di antaranya sudah live, masing-masing dibangun end-to-end dari arsitektur sampai deployment.",
+      desc: "Dari proyek hackathon hingga proyek magang. Lima di antaranya sudah live, dan Kocok, dibuat untuk QIE Hackathon 3.0, berjalan di QIE Mainnet. Masing-masing dibangun end-to-end dari arsitektur sampai deployment.",
     },
     projects: {
       items: [
+        {
+          title: "KOCOK: ARISAN ON-CHAIN DI QIE MAINNET",
+          desc: "Kontrak tanpa admin memegang setoran dan jaminan, serta menahan sebagian hadiah sampai sisa setoran pemenang tertutup. Anggota mengocok bersama dengan amplop rahasia (commit-reveal EIP-712). Grup uji 1 di mainnet (dompet sendiri) selesai 3 putaran: tiap anggota setor 4 QUSDC dan menerima kembali 3,97, saldo kontrak akhir 0. Submission QIE Hackathon 3.0, hasil 10 Des 2026.",
+        },
         {
           title: "BANSOSCHAIN: JEJAK AUDIT BANSOS",
           desc: "Setiap tahap, dari pengajuan hingga pencairan, dicatat on-chain dan bisa diperiksa siapa saja. Dua kontrak terverifikasi di BNB Chain Testnet, indexer Ponder, dan penilaian kelayakan AI dengan pengawasan manusia. Submission Indonesia Web3 Hackathon 2026.",

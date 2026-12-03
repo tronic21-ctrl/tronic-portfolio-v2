@@ -6,10 +6,10 @@ export const metadata: Metadata = {
   verification: {
     google: "uy8E8rrZMYLlMd3kgT1ZGvlRkaR2PJOUUSnCWSnnjK4",
   },
-  description: "Riko Tronic is a Web3 developer from Indonesia building DeFi analytics and on-chain tooling. Featured project: BanSOSChain, a public audit trail for social aid disbursement.",
+  description: "Riko Tronic is a Web3 developer from Indonesia building DeFi analytics and on-chain tooling. Featured project: Kocok, an on-chain arisan (rotating savings group) with a verified contract on QIE Mainnet.",
   openGraph: {
     title: "Riko Tronic",
-    description: "Riko Tronic is a Web3 developer from Indonesia building DeFi analytics and on-chain tooling. Featured project: BanSOSChain, a public audit trail for social aid disbursement.",
+    description: "Riko Tronic is a Web3 developer from Indonesia building DeFi analytics and on-chain tooling. Featured project: Kocok, an on-chain arisan (rotating savings group) with a verified contract on QIE Mainnet.",
     type: "website",
     url: "https://rikotronic.vercel.app",
     images: [
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Riko Tronic",
-    description: "Riko Tronic is a Web3 developer from Indonesia building DeFi analytics and on-chain tooling. Featured project: BanSOSChain, a public audit trail for social aid disbursement.",
+    description: "Riko Tronic is a Web3 developer from Indonesia building DeFi analytics and on-chain tooling. Featured project: Kocok, an on-chain arisan (rotating savings group) with a verified contract on QIE Mainnet.",
     images: ["https://rikotronic.vercel.app/og-image.png"],
   },
 };
