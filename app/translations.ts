@@ -137,7 +137,7 @@ export const translations = {
         },
         {
           title: "BANSOSCHAIN: SOCIAL AID AUDIT TRAIL",
-          desc: "Every step from application to disbursement is recorded on-chain and checkable by anyone. Two verified contracts on BNB Chain Testnet, a Ponder indexer, and AI eligibility review with human oversight. Indonesia Web3 Hackathon 2026 submission.",
+          desc: "Every step from application to payout is recorded on-chain and checkable by anyone. An AI reviews each application, followed by a 24-hour objection window before funds move. Two verified contracts on BNB Chain Testnet.",
         },
         {
           title: "TRONICLENS: ON-CHAIN INTELLIGENCE",
@@ -321,7 +321,7 @@ export const translations = {
         },
         {
           title: "BANSOSCHAIN: JEJAK AUDIT BANSOS",
-          desc: "Setiap tahap, dari pengajuan hingga pencairan, dicatat on-chain dan bisa diperiksa siapa saja. Dua kontrak terverifikasi di BNB Chain Testnet, indexer Ponder, dan penilaian kelayakan AI dengan pengawasan manusia. Submission Indonesia Web3 Hackathon 2026.",
+          desc: "Setiap tahap, dari pengajuan hingga pencairan, dicatat on-chain dan bisa diperiksa siapa saja. AI menilai tiap pengajuan, lalu ada masa sanggah 24 jam sebelum dana cair. Dua kontrak terverifikasi di BNB Chain Testnet.",
         },
         {
           title: "TRONICLENS: ON-CHAIN INTELLIGENCE",
